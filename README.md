@@ -1,162 +1,126 @@
-# 🎯 Micropigmentación Popayán - Landing Page SEO Optimizada
+# Micropigmentación en Manizales — Natalia Pinzón
 
-## Especialista: Natalia Pinzón | 15 años de experiencia
+Landing page estática para presentar los servicios de micropigmentación de Natalia Pinzón en Manizales, Caldas. No tiene backend. Google Analytics 4 aún no está instalado; consulta la sección [Analítica](#analítica).
 
----
+## Ejecutar localmente
 
-## 📋 Estado: ✅ LISTO PARA PRODUCCIÓN
+Desde la raíz del proyecto:
 
-Esta landing page está optimizada para **SEO local** y lista para publicar en producción.
-
----
-
-## 🚀 Quick Start
-
-### Opción 1: Vercel (Recomendado)
-```bash
-npm install -g vercel
-vercel --prod
+```powershell
+python -m http.server 8000 --directory docs
 ```
 
-### Opción 2: Netlify
-1. Drag & drop tu carpeta a https://netlify.com
-2. Deploy automático
+Abre `http://localhost:8000`.
 
-### Opción 3: Servidor Local (Desarrollo)
-```bash
-npx serve
-# o
-python -m http.server 8000
-```
-
-Abre: `http://localhost:8000`
+El sitio está organizado para publicarse desde `docs/` en GitHub Pages. El dominio configurado en `docs/CNAME` es `natapinzon.com`.
 
 ---
 
 ## 🎯 Características
 
-### ✅ SEO Local Optimizado
-- **H1 principal**: "Micropigmentación en Popayán por Natalia Pinzón"
+### SEO local
+- **H1 principal**: "Micropigmentación en Manizales por Natalia Pinzón"
 - **Title**: Incluye keyword local + años de experiencia
 - **Meta description**: Con ubicación y servicios
-- **Meta geo tags**: Para búsquedas locales (Popayán)
-- **JSON-LD Schema**: LocalBusiness para Google
+- **Meta geo tags**: Para búsquedas locales (Manizales)
+- **JSON-LD Schema**: LocalBusiness
 - **Sitemap.xml**: URLs mapeadas
 - **robots.txt**: Instrucciones rastreo
 
-### ✅ Semántica HTML5 + Accesibilidad
-- Estructura semántica correcta
-- ARIA labels completos
-- Alt text descriptivo en imágenes
-- WCAG 2.1 compliant
+### Diseño y contenido
+- Diseño adaptable a escritorio y móvil.
+- Galería de referencias con enlaces individuales para abrir cada imagen completa.
+- Carrusel con avance automático cada 5 segundos y controles manuales.
+- Video MP4 local para mostrar cómo llegar al local.
+- Mapa OpenStreetMap con coordenadas editables en la configuración.
+- Enlaces de WhatsApp generados desde `docs/config.json`.
 
-### ✅ Performance
-- Lighthouse 90+
-- Script `defer` (no bloquea)
-- Lazy loading en imágenes
-- CDN para librerías
-
-### ✅ Dinámico desde config.json
-- Actualizar **sin re-deploy**
-- Cambios de WhatsApp, contacto, footer
+### Analítica
+- Google Analytics 4 no está conectado actualmente.
+- Analytics estima la ciudad de cada visitante; no asigna la ubicación del negocio a las visitas.
 
 ---
 
 ## 📁 Estructura
 
 ```
-index.html              # HTML semántico + SEO crítico
-js/app.js              # JavaScript limpio (carga config.json)
-config.json            # Datos dinámicos (WhatsApp, contacto)
-css/style.css          # Estilos personalizados
-images/                # Portfolio de trabajos
-sitemap.xml            # URLs para Google
-robots.txt             # Instrucciones rastreo
+docs/
+  index.html            # Página publicada
+  config.json           # WhatsApp, contacto, ubicación y pie de página
+  css/style.css         # CSS compilado que usa la página publicada
+  js/app.js             # Menú, configuración, mapa y carrusel
+  images/               # Portafolio e imágenes de referencia
+  video/                # Video local del recorrido al local
+  CNAME                 # Dominio personalizado
+  sitemap.xml           # Sitemap del sitio publicado
+  robots.txt            # Instrucciones para rastreadores
+css/style.css           # Fuente de estilos; compilar hacia docs/css/style.css
 ```
 
 ---
 
 ## ⚙️ Configuración
 
-### Cambiar WhatsApp
-Edita `config.json`:
+Edita `docs/config.json` para cambiar WhatsApp, contacto, ubicación del mapa y el texto del pie de página. Las coordenadas actuales del marcador son latitud `5.068146` y longitud `-75.516901`; el zoom válido es un entero entre 1 y 19.
+
 ```json
 {
   "whatsapp": {
     "number": "+573137300964",
-    "message": "Hola Natalia..."
-  }
-}
-```
-
-### Cambiar Contacto
-```json
-{
+    "message": "Hola Natalia, quisiera información sobre los servicios de micropigmentación en Manizales"
+  },
   "contact": {
     "phone": "+57 3137300964",
-    "instagram": "@nataliapinzon"
-  }
-}
-```
-
-### Footer Copyright
-```json
-{
-  "footer": "© 2026 Natalia Pinzón - Micropigmentación Popayán"
+    "instagram": "https://www.instagram.com/natymicropigmentadora/"
+  },
+  "location": {
+    "latitude": 5.068146,
+    "longitude": -75.516901,
+    "zoom": 19
+  },
+  "footer": "© 2026 Natalia Pinzón - Micropigmentación Manizales"
 }
 ```
 
 ---
 
-## 🔍 Contenido SEO Crítico (EN HTML)
+## 🔍 Contenido SEO y datos dinámicos
 
-❌ **NO está en JavaScript**:
-- `<title>` - Optimizado para "Micropigmentación Popayán"
-- `<h1>` - Principal y única
-- Ubicación "Popayán, Colombia"
-- About/Bio de Natalia
-- Servicios listados
-- Meta tags de SEO
-
-✅ **SÍ está en config.json + JavaScript**:
-- WhatsApp number y message
-- Teléfono, Instagram
-- Botones CTA
-- Footer copyright
+El título, la descripción, los servicios, la biografía y la ubicación principal están escritos en `docs/index.html` para que formen parte del HTML de la página. Los datos que cambian con frecuencia —WhatsApp, teléfono, Instagram, coordenadas y pie de página— se leen desde `docs/config.json` mediante `docs/js/app.js`.
 
 ---
 
 ## 📊 Palabras Clave Objetivo
 
 ### Primarias
-- "Micropigmentación en Popayán"
+- "Micropigmentación en Manizales"
 - "Natalia Pinzón"
 - "Especialista en micropigmentación"
 
 ### Secundarias
-- "Microblading Popayán"
+- "Microblading Manizales"
 - "Cejas, ojos, labios"
-- "Popayán, Colombia"
+- "Manizales, Colombia"
 
 ---
 
-## 🌐 Deployment
+## 🌐 Publicación y servicios de Google
 
 ### Google Search Console
-1. Ir a https://search.google.com/search-console/
-2. Agregar propiedad
-3. Enviar `sitemap.xml`
-4. Esperar indexación (2-3 días)
+1. Añade y verifica `https://natapinzon.com/` en [Google Search Console](https://search.google.com/search-console/).
+2. Envía el sitemap: `https://natapinzon.com/sitemap.xml`.
+3. La indexación y sus tiempos dependen de Google; no se pueden garantizar posiciones ni plazos.
 
 ### Google Business Profile
-1. Ir a https://business.google.com
-2. Crear/reclamar negocio
-3. Completar información
-4. Verificar ubicación
+Administra el perfil desde [Google Business Profile](https://business.google.com/) y mantén la dirección y el área de servicio consistentes con Manizales, Caldas.
 
-### Analytics (Opcional)
-1. Crear propiedad en https://analytics.google.com
-2. Agregar código de seguimiento a `<head>`
+### Analítica
+
+Google Analytics 4 no está instalado en el código actual. Para conectarlo se necesita el ID de medición de la propiedad, con formato `G-XXXXXXXXXX`, y añadir la etiqueta correspondiente a `docs/index.html`.
+
+Analytics estima la ciudad de cada visita mediante la conexión del visitante; no usa la ubicación del negocio para asignar la ciudad. Para consultar las visitas atribuidas a Manizales, en GA4 abre **Explorar → Formato libre**, añade la dimensión **Ciudad** y aplica un filtro donde **Ciudad coincide exactamente con Manizales**. Ese filtro limita el informe; no convierte visitas de otras ciudades en visitas de Manizales ni elimina esos datos.
+
+No agregues un ID de ejemplo como si fuera real. Verifica la etiqueta en el sitio publicado antes de considerar la instalación terminada.
 
 ---
 
@@ -174,9 +138,9 @@ Edita `config.json`:
 - Con técnicas específicas
 
 ### 3. Galería (Portfolio)
-- Carrusel Swiper
-- Imágenes antes/después
-- Lazy loading automático
+- Carrusel Swiper con avance automático cada 5 segundos y controles manuales.
+- Opciones minimalistas para abrir imágenes de cuidados y referencias en tamaño completo.
+- Carga diferida en las imágenes configuradas con `loading="lazy"`.
 
 ### 4. Sobre Mí
 - Bio completa de Natalia
@@ -184,9 +148,10 @@ Edita `config.json`:
 - Técnicas y bioseguridad
 
 ### 5. Contacto
-- Ubicación: Popayán, Colombia
-- WhatsApp dinámico
-- Teléfono y Instagram
+- Ubicación: Manizales, Caldas, Colombia.
+- Video local `docs/video/Video_negocio.mp4`.
+- Mapa OpenStreetMap con coordenadas editables en `docs/config.json`.
+- WhatsApp, teléfono e Instagram.
 
 ### 6. Botón FAB WhatsApp
 - Fijo en esquina derecha
@@ -197,77 +162,39 @@ Edita `config.json`:
 ## 🛠️ Tecnologías
 
 - **HTML5**: Semántica correcta
-- **Tailwind CSS**: Utilidades responsive
+- **Tailwind CSS**: Utilidades responsive; CSS compilado en `docs/css/style.css`
 - **Swiper JS**: Carrusel portfolio
-- **JavaScript**: app.js para dinámico
-- **JSON**: config.json centralizado
+- **JavaScript**: `docs/js/app.js` para comportamiento dinámico
+- **JSON**: `docs/config.json` para datos del sitio
+- **OpenStreetMap**: Mapa del local
+- **MP4**: Video local para llegar al establecimiento
 
 ---
 
 ## 📚 Documentación
 
-Para más detalles, lee:
-- `SEO-ARCHITECTURE.md` - Arquitectura SEO
-- `TECHNICAL-ARCHITECTURE.md` - Estructura técnica
-- `IMPLEMENTATION-CHECKLIST.md` - Checklist completo
-- `DEPLOYMENT-GUIDE.md` - Guía paso a paso
-- `SUMMARY.md` - Resumen de cambios
+El código principal y la configuración de publicación están en `docs/`. Actualiza este README cuando cambien las rutas, servicios externos o pasos de despliegue.
 
 ---
 
-## ✅ Testing
+## 🧪 Validación antes de publicar
 
-### Lighthouse
-```bash
-npm install -g lighthouse
-lighthouse https://tu-dominio.com
+1. Sirve `docs/` localmente y revisa la página en escritorio y móvil.
+2. Comprueba que carguen `docs/config.json`, las imágenes y el video.
+3. Revisa que el marcador del mapa esté en las coordenadas deseadas.
+4. Si actualizaste estilos en `css/style.css`, vuelve a generar el CSS publicado:
+
+```powershell
+npx --yes tailwindcss@3.4.17 -i .\css\style.css -o .\docs\css\style.css --content .\docs\index.html --minify
 ```
 
-### Schema Validation
-https://validator.schema.org/
+5. Si cambiaste metadatos estructurados, valídalos en [Schema Markup Validator](https://validator.schema.org/).
 
-### Mobile Friendly
-https://search.google.com/test/mobile-friendly
-
----
-
-## 📈 Expectativas
-
-### Mes 1-2
-- Indexación en Google
-- 50-100 visitas
-
-### Mes 3-4
-- Aparecer en búsquedas locales
-- 200-500 visitas
-- Posiciones 5-10
-
-### Mes 5-6
-- Posición 1-3 para "Micropigmentación Popayán"
-- 500-1000+ visitas
-- 5-100 consultas WhatsApp
-
----
-
-## 🎯 SEO Checklist
-
-- [x] H1 único, optimizado
-- [x] Title + meta description
-- [x] Meta geo tags (Popayán)
-- [x] JSON-LD LocalBusiness
-- [x] Sitemap.xml
-- [x] robots.txt
-- [x] Alt text en imágenes
-- [x] Estructura semántica
-- [x] Mobile responsive
-- [x] Lighthouse 90+
-
----
 
 ## 📞 Contacto
 
 **Especialista**: Natalia Pinzón  
-**Ubicación**: Popayán, Cauca, Colombia  
+**Ubicación**: Manizales, Caldas, Colombia
 **WhatsApp**: +57 3137300964  
 **Instagram**: @nataliapinzon  
 
@@ -278,32 +205,3 @@ https://search.google.com/test/mobile-friendly
 Proyecto personalizado para Natalia Pinzón - 2026
 
 ---
-
-**Versión**: 2.0 - SEO Optimized  
-**Fecha**: 8 de enero de 2026  
-**Estado**: 🟢 PRODUCCIÓN
-
-- Este proyecto ahora usa Tailwind CSS vía CDN incluido en `index.html`.
-- El botón flotante de WhatsApp y el enlace en la sección de contacto se generan desde el campo `whatsapp` en `config.json`.
-- Edita `config.json` > `whatsapp.number` con tu número en formato internacional (ej. `+34600000000`) y `whatsapp.message`.
- - Este proyecto ahora usa Tailwind CSS vía CDN incluido en `index.html`.
- - El proyecto no tiene backend; todo es frontend estático. El formulario de contacto es de demostración (alerta) y no envía datos a un servidor.
- - El botón flotante de WhatsApp y el enlace en la sección de contacto se generan desde el campo `whatsapp` en `config.json`.
- - El icono de WhatsApp se encuentra en `images/whatsapp.png`. Puedes reemplazarlo por una PNG real conservando el nombre `whatsapp.png`.
- - Edita `config.json` > `whatsapp.number` con tu número en formato internacional (ej. `+34600000000`) y `whatsapp.message`.
- - Este proyecto usa exclusivamente Tailwind CSS (CDN). Se ha eliminado `css/style.css` para usar solo utilidades Tailwind.
- - El proyecto no tiene backend; todo es frontend estático. El formulario de contacto es de demostración (alerta) y no envía datos a un servidor.
- - El icono de WhatsApp está integrado como un SVG en línea (usa `currentColor`) para un estilo consistente de Tailwind; no se requiere una imagen externa.
-
-Estructura:
-
-- `index.html` — plantilla principal
-- `css/style.css` — estilos
-- `js/app.js` — carga `config.json` y renderiza
-- `config.json` — cambia textos, servicios, portafolio y datos de contacto
-- `images/` — placeholders
-
-Personalización rápida:
-
-- Para añadir un servicio: agregar un objeto con `title`, `desc` y opcional `price` en `services`.
-- Para añadir una foto al portafolio: subir imagen en `images/` y añadir su ruta en `portfolio[].image`.

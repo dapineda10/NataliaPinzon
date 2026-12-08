@@ -1,524 +1,612 @@
 <!doctype html>
 <html lang="es">
+
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="robots" content="index,follow" />
 
   <!-- SEO: Títulos y Meta críticos (SIN JavaScript) -->
-  <title>Micropigmentación en Popayán | Natalia Pinzón - 15 años de experiencia</title>
-  <meta name="description" content="Micropigmentación profesional en Popayán, Colombia. Especialista con 15 años de experiencia en cejas, ojos y labios. Técnicas seguras, normas de bioseguridad, resultados naturales." />
-  
+  <title>Micropigmentación en Manizales | Natalia Pinzón - 15 años de experiencia</title>
+  <meta name="description"
+    content="Micropigmentación profesional en Manizales, Colombia. Especialista con 15 años de experiencia en cejas, ojos y labios. Técnicas seguras, normas de bioseguridad, resultados naturales." />
+
   <!-- Locales Meta Tags -->
-  <meta name="geo.placename" content="Popayán, Cauca, Colombia" />
+  <meta name="geo.placename" content="Manizales, Caldas, Colombia" />
   <meta name="geo.region" content="CO-CA" />
-  <meta property="og:title" content="Micropigmentación en Popayán | Natalia Pinzón" />
-  <meta property="og:description" content="Especialista en micropigmentación con 15 años de experiencia en Popayán." />
+  <meta property="og:title" content="Micropigmentación en Manizales | Natalia Pinzón" />
+  <meta property="og:description"
+    content="Especialista en micropigmentación con 15 años de experiencia en Manizales." />
   <meta property="og:type" content="business.business" />
   <meta name="twitter:card" content="summary_large_image" />
-  
+
   <!-- Preload para Core Web Vitals -->
-  <link rel="preload" href="https://cdn.tailwindcss.com" as="script" />
   <link rel="preload" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" as="style" />
-   <!-- CANÓNICA -->
+  <!-- CANÓNICA -->
   <link rel="canonical" href="https://natapinzon.com/" />
-  
-  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Lato:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
   <!-- Swiper CSS y JS -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
   <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
 </head>
 
-<body class="antialiased text-gray-800 bg-white">
+<body class="antialiased text-gray-800">
 
-<!-- Header (Semántico) -->
-<header class="border-b" role="banner">
-  <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
-    <!-- H1: Optimizado para SEO local - NO desde JS -->
-    <h1 class="text-xl font-semibold text-pink-600">
-      Micropigmentación en Popayán por Natalia Pinzón
-    </h1>
-    <!-- Botón hamburguesa (visible en móviles) -->
-    <button id="mobile-menu-button" class="md:hidden inline-flex items-center justify-center p-2 rounded-md text-gray-700 hover:bg-gray-100 focus:outline-none" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menú">
-      <svg id="icon-menu" class="w-6 h-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
-      </svg>
-    </button>
-  </div>
+  <!-- Header (Semántico) -->
+  <header class="border-b" role="banner">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+      <!-- H1: Optimizado para SEO local - NO desde JS -->
+      <h1 class="text-xl font-semibold text-pink-600">
+        Micropigmentación en Manizales por Natalia Pinzón
+      </h1>
+      <!-- Botón hamburguesa (visible en móviles) -->
+      <button id="mobile-menu-button"
+        class="md:hidden inline-flex items-center justify-center p-2 rounded-md text-gray-700 hover:bg-gray-100 focus:outline-none"
+        aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menú">
+        <svg id="icon-menu" class="w-6 h-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+          stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
 
-  <!-- Navegación Principal (Semántica) -->
-  <nav class="hidden md:flex max-w-6xl mx-auto px-6 md:items-center md:space-x-4 text-sm" role="navigation" aria-label="Navegación principal">
-    <a href="#servicios" class="hover:text-pink-600">Servicios</a>
-    <a href="#trabajos" class="hover:text-pink-600">Trabajos</a>
-    <a href="#sobre-mi" class="hover:text-pink-600">Sobre mí</a>
-    <a href="#contacto" id="cta-header" class="ml-auto bg-pink-600 text-white px-3 py-1 rounded-md">
-      Reserva
-    </a>
-  </nav>
-  
-  <!-- Menú móvil (colapsable) -->
-  <div id="mobile-menu" class="absolute left-6 right-6 top-20 z-40 bg-white rounded-lg shadow-md px-4 py-4 hidden md:hidden">
-    <nav class="flex flex-col gap-3 text-base">
-      <a href="#servicios" class="block px-2 py-2 rounded hover:bg-gray-100">Servicios</a>
-      <a href="#trabajos" class="block px-2 py-2 rounded hover:bg-gray-100">Trabajos</a>
-      <a href="#sobre-mi" class="block px-2 py-2 rounded hover:bg-gray-100">Sobre mí</a>
-      <a href="#contacto" class="block px-2 py-2 rounded bg-pink-600 text-white text-center">Reserva</a>
+    <!-- Navegación Principal (Semántica) -->
+    <nav class="hidden md:flex max-w-6xl mx-auto px-6 md:items-center md:space-x-4 text-sm" role="navigation"
+      aria-label="Navegación principal">
+      <a href="#servicios" class="hover:text-pink-600">Servicios</a>
+      <a href="#trabajos" class="hover:text-pink-600">Trabajos</a>
+      <a href="#sobre-mi" class="hover:text-pink-600">Sobre mí</a>
+      <a href="#contacto" id="cta-header" class="ml-auto bg-pink-600 text-white px-3 py-1 rounded-md">
+        Reserva
+      </a>
     </nav>
-  </div>
-</header>
 
-<main role="main">
-
-  <!-- HERO SECTION - SEO CRÍTICO (contenido en HTML, no en JS) -->
-  <section class="bg-gray-50" aria-labelledby="hero-title">
-    <div class="max-w-4xl mx-auto px-6 py-14 text-center">
-      <h2 id="hero-title" class="text-3xl font-bold">
-        Especialista en micropigmentación en Popayán
-      </h2>
-      <p class="mt-4 text-gray-600 text-lg">
-        Profesional con 15 años de experiencia en técnicas seguras de micropigmentación: cejas, ojos y labios. 
-        Manejo correcto de bioseguridad y resultados naturales que armonizan tu rostro.
-      </p>
-      <a
-        id="cta-hero"
-        href="#contacto"
-        class="inline-block mt-6 bg-pink-600 text-white px-6 py-3 rounded-full shadow hover:bg-pink-700 transition"
-        aria-label="Contactar por WhatsApp para reservar consulta">
-        Reservar por WhatsApp
-      </a>
+    <!-- Menú móvil (colapsable) -->
+    <div id="mobile-menu"
+      class="absolute left-6 right-6 top-20 z-40 bg-white rounded-lg shadow-md px-4 py-4 hidden md:hidden">
+      <nav class="flex flex-col gap-3 text-base">
+        <a href="#servicios" class="block px-2 py-2 rounded hover:bg-gray-100">Servicios</a>
+        <a href="#trabajos" class="block px-2 py-2 rounded hover:bg-gray-100">Trabajos</a>
+        <a href="#sobre-mi" class="block px-2 py-2 rounded hover:bg-gray-100">Sobre mí</a>
+        <a href="#contacto" class="block px-2 py-2 rounded bg-pink-600 text-white text-center">Reserva</a>
+      </nav>
     </div>
-  </section>
+  </header>
 
-  <!-- SERVICIOS SECTION - SEO CRÍTICO (contenido en HTML) -->
-  <section id="servicios" class="py-12" aria-labelledby="servicios-title">
-    <div class="max-w-6xl mx-auto px-6">
-      <h2 id="servicios-title" class="text-2xl font-semibold mb-6">Servicios de Micropigmentación en Popayán</h2>
-      <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3" role="list">
-        <article class="bg-white p-6 rounded-lg shadow-sm" role="listitem">
-          <h3 class="font-medium">Micropigmentación de labios</h3>
-          <ul class="mt-3 text-sm text-gray-600 space-y-1">
-            <li>• Contorno</li>
-            <li>• Relleno de color</li>
-            <li>• Neutralización</li>
-          </ul>
-        </article>
+  <main role="main">
 
-        <article class="bg-white p-6 rounded-lg shadow-sm" role="listitem">
-          <h3 class="font-medium">Delineado de ojos</h3>
-          <ul class="mt-3 text-sm text-gray-600 space-y-1">
-            <li>• Párpado superior</li>
-            <li>• Párpado inferior</li>
-          </ul>
-        </article>
+    <!-- HERO SECTION - SEO CRÍTICO (contenido en HTML, no en JS) -->
+    <section class="bg-gray-50" aria-labelledby="hero-title">
+      <div class="max-w-4xl mx-auto px-6 py-14 text-center">
+        <h2 id="hero-title" class="text-3xl font-bold">
+          Especialista en micropigmentación en Manizales
+        </h2>
+        <p class="mt-4 text-gray-600 text-lg">
+          Profesional con 15 años de experiencia en técnicas seguras de micropigmentación: cejas, ojos y labios.
+          Manejo correcto de bioseguridad y resultados naturales que armonizan tu rostro.
+        </p>
+        <a id="cta-hero" href="#contacto"
+          class="inline-block mt-6 bg-pink-600 text-white px-6 py-3 rounded-full shadow hover:bg-pink-700 transition"
+          aria-label="Contactar por WhatsApp para reservar consulta">
+          Reservar por WhatsApp
+        </a>
+      </div>
+    </section>
 
-        <article class="bg-white p-6 rounded-lg shadow-sm" role="listitem">
-          <h3 class="font-medium">Micropigmentación de cejas</h3>
-          <ul class="mt-3 text-sm text-gray-600 space-y-1">
-            <li>• Sombredadas</li>
-            <li>• Pelo a pelo</li>
-            <li>• Mixtas</li>
-          </ul>
+    <!-- SERVICIOS SECTION - SEO CRÍTICO (contenido en HTML) -->
+    <section id="servicios" class="py-12" aria-labelledby="servicios-title">
+      <div class="max-w-6xl mx-auto px-6">
+        <h2 id="servicios-title" class="text-2xl font-semibold mb-6">Servicios de Micropigmentación en Manizales</h2>
+        <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3" role="list">
+          <article class="bg-white p-6 rounded-lg shadow-sm" role="listitem">
+            <h3 class="font-medium">Micropigmentación de labios</h3>
+            <ul class="mt-3 text-sm text-gray-600 space-y-1">
+              <li>• Contorno</li>
+              <li>• Relleno de color</li>
+              <li>• Neutralización</li>
+            </ul>
+          </article>
+
+          <article class="bg-white p-6 rounded-lg shadow-sm" role="listitem">
+            <h3 class="font-medium">Delineado de ojos</h3>
+            <ul class="mt-3 text-sm text-gray-600 space-y-1">
+              <li>• Párpado superior</li>
+              <li>• Párpado inferior</li>
+            </ul>
+          </article>
+
+          <article class="bg-white p-6 rounded-lg shadow-sm" role="listitem">
+            <h3 class="font-medium">Micropigmentación de cejas</h3>
+            <ul class="mt-3 text-sm text-gray-600 space-y-1">
+              <li>• Sombredadas</li>
+              <li>• Pelo a pelo</li>
+              <li>• Mixtas</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- INFO SEO SECTION - Micropigmentación y Cuidados -->
+    <section id="micropigmentacion-info" class="py-12 bg-white" aria-labelledby="info-title">
+      <div class="max-w-4xl mx-auto px-6">
+
+        <h2 id="info-title" class="text-2xl font-semibold mb-6">
+          ¿Qué es la micropigmentación y qué debes saber antes y después del tratamiento?
+        </h2>
+
+        <p class="text-gray-600 leading-relaxed mb-6">
+          La <strong>micropigmentación</strong>, también conocida como <strong>maquillaje permanente</strong>,
+          es un procedimiento estético que consiste en implantar pigmentos en las capas superficiales de la piel
+          con el objetivo de mejorar, corregir y definir rasgos faciales como <strong>cejas, labios y ojos</strong>.
+          En Manizales, este tratamiento es ideal para quienes buscan resultados naturales y duraderos,
+          reduciendo el uso diario de maquillaje.
+        </p>
+
+        <h3 class="text-xl font-semibold mb-4">
+          ¿Qué esperar después de realizarte una micropigmentación?
+        </h3>
+
+        <p class="text-gray-600 leading-relaxed mb-4">
+          El día siguiente al tratamiento es completamente normal notar la zona tratada
+          <strong>ligeramente inflamada, sensible o enrojecida</strong>. También pueden aparecer
+          <strong>pequeñas costras o heridas superficiales</strong>, ya que el cuerpo inicia su proceso natural
+          de cicatrización.
+        </p>
+
+        <p class="text-gray-600 leading-relaxed mb-4">
+          Durante los primeros días es fundamental mantener una <strong>higiene estricta</strong>,
+          ya que la piel se encuentra más vulnerable y una mala limpieza podría provocar infecciones.
+        </p>
+
+        <p class="text-gray-600 leading-relaxed mb-6">
+          A los pocos días, el color puede verse <strong>más oscuro de lo esperado</strong>.
+          Cuando la costra se desprende, muchas personas creen que el pigmento desapareció,
+          pero esto es normal. El color real de la micropigmentación se <strong>estabiliza aproximadamente
+            al mes</strong>, momento en el que se evalúa si es necesario realizar un retoque.
+        </p>
+
+        <h3 class="text-xl font-semibold mb-4">
+          Algunos Cuidados después de la micropigmentación
+        </h3>
+
+        <p class="text-gray-600 leading-relaxed mb-4">
+          Seguir correctamente los cuidados post tratamiento es clave para lograr un resultado uniforme,
+          natural y duradero:
+        </p>
+
+        <ul class="list-disc pl-6 text-gray-600 space-y-2 mb-6">
+          <li>No usar lentes de contacto durante los primeros dos días para evitar contacto con bacterias.</li>
+          <li>
+            Aplicar crema cicatrizante
+            <strong>tres veces al día</strong>, siempre con las manos limpias.
+          </li>
+          <li>
+            No mojar la zona tratada hasta que la costra se desprenda por completo.
+            Evitar piscina, sauna, aguas termales y el mar.
+          </li>
+          <li>
+            Evitar la exposición directa al sol y no aplicar maquillaje ni productos cosméticos
+            durante el proceso de cicatrización.
+          </li>
+          <li>
+            No realizar deportes ni actividad física intensa durante los primeros cinco días.
+          </li>
+        </ul>
+
+        <p class="text-gray-600 leading-relaxed">
+          La cicatrización suele tardar alrededor de <strong>10 días</strong>.
+          Pasado este tiempo, podrás retomar tu rutina habitual.
+          El retoque se realiza aproximadamente <strong>un mes después</strong> para perfeccionar el resultado final.
+        </p>
+
+      </div>
+    </section>
+
+    <section id="micropigmentacion-referencias" class="py-10 bg-gray-50" aria-labelledby="referencias-title">
+      <div class="max-w-6xl mx-auto px-6">
+
+        <h2 id="referencias-title" class="text-2xl font-semibold mb-3 text-center">
+          Proceso y cuidados de la micropigmentación
+        </h2>
+
+        <p class="reference-instruction" role="note">
+          <span class="reference-instruction-icon" aria-hidden="true">✦</span>
+          <span>Elige una opción para abrir la imagen completa.</span>
+        </p>
+
+        <div class="reference-gallery">
+          <a href="images/que-esperar-despues-micropigmentacion.jpeg" target="_blank" rel="noopener"
+            class="reference-option" aria-label="Ver imagen ampliada: Qué esperar después de la micropigmentación">
+            <span class="reference-option-number" aria-hidden="true">01</span>
+            <span class="reference-option-label">Qué esperar</span>
+            <span class="reference-option-arrow" aria-hidden="true">↗</span>
+          </a>
+
+          <a href="images/cuidados-micropigmentacion-labios-2.jpeg" target="_blank" rel="noopener"
+            class="reference-option"
+            aria-label="Ver imagen ampliada: Cicatrización después de la micropigmentación de labios">
+            <span class="reference-option-number" aria-hidden="true">02</span>
+            <span class="reference-option-label">Cicatrización</span>
+            <span class="reference-option-arrow" aria-hidden="true">↗</span>
+          </a>
+
+          <a href="images/proceso-sanacion-feliz.jpeg" target="_blank" rel="noopener" class="reference-option"
+            aria-label="Ver imagen ampliada: Proceso de sanación">
+            <span class="reference-option-number" aria-hidden="true">03</span>
+            <span class="reference-option-label">Sanación</span>
+            <span class="reference-option-arrow" aria-hidden="true">↗</span>
+          </a>
+
+          <a href="images/no-tatuaje-primer-capa-piel.jpeg" target="_blank" rel="noopener" class="reference-option"
+            aria-label="Ver imagen ampliada: No es tatuaje">
+            <span class="reference-option-number" aria-hidden="true">04</span>
+            <span class="reference-option-label">No es tatuaje</span>
+            <span class="reference-option-arrow" aria-hidden="true">↗</span>
+          </a>
+
+          <a href="images/cuidados-delineado-ojos.jpeg" target="_blank" rel="noopener" class="reference-option"
+            aria-label="Ver imagen ampliada: Cuidados del delineado de ojos">
+            <span class="reference-option-number" aria-hidden="true">05</span>
+            <span class="reference-option-label">Ojos</span>
+            <span class="reference-option-arrow" aria-hidden="true">↗</span>
+          </a>
+
+          <a href="images/cuidados-post-cejas.jpeg" target="_blank" rel="noopener" class="reference-option"
+            aria-label="Ver imagen ampliada: Cuidados de cejas">
+            <span class="reference-option-number" aria-hidden="true">06</span>
+            <span class="reference-option-label">Cejas</span>
+            <span class="reference-option-arrow" aria-hidden="true">↗</span>
+          </a>
+
+          <a href="images/cuidados-micropigmentacion-labios.jpeg" target="_blank" rel="noopener"
+            class="reference-option" aria-label="Ver imagen ampliada: Cuidados de labios">
+            <span class="reference-option-number" aria-hidden="true">07</span>
+            <span class="reference-option-label">Labios</span>
+            <span class="reference-option-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+
+
+    <!-- PORTFOLIO SECTION - Puede cargarse desde JS (no es crítico para SEO) -->
+    <section id="trabajos" class="py-12 bg-gray-50" aria-labelledby="portfolio-title">
+      <div class="max-w-6xl mx-auto px-6">
+        <h2 id="portfolio-title" class="text-3xl font-bold mb-10 text-center text-gray-900">Esto es solo una parte de mi
+          trabajo.
+          <br>¡Descubre mucho más en mis redes!
+        </h2>
+
+        <!-- Swiper -->
+        <div class="swiper mySwiper">
+          <div class="swiper-wrapper">
+            <!-- Card 1 -->
+            <div class="swiper-slide">
+              <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                <picture>
+                  <source srcset="images/CejasPeloAPeloPopayan.webp" type="image/webp" />
+                  <img src="images/CejasPeloAPeloPopayan.jpeg" alt="Cejas pelo a pelo natural en Manizales"
+                    class="w-full h-96 object-cover transition-transform duration-300 group-hover:scale-105"
+                    loading="lazy" />
+                </picture>
+                <div
+                  class="absolute inset-0 bg-black bg-opacity-30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                  <p class="text-white text-center font-medium px-2">Cejas pelo a pelo</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="swiper-slide">
+              <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                <picture>
+                  <source srcset="images/MicroblandingCejasPopayan.webp" type="image/webp" />
+                  <img src="images/MicroblandingCejasPopayan.jpeg"
+                    alt="Transformación de cejas con microblading en Manizales"
+                    class="w-full h-96 object-cover transition-transform duration-300 group-hover:scale-105"
+                    loading="lazy" />
+                </picture>
+                <div
+                  class="absolute inset-0 bg-black bg-opacity-30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                  <p class="text-white text-center font-medium px-2">Transformación de cejas</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="swiper-slide">
+              <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                <picture>
+                  <source srcset="images/MicropigmentaciónLabiosPopayan.webp" type="image/webp" />
+                  <img src="images/MicropigmentaciónLabiosPopayan.jpeg" alt="Labios pigmentados natural en Manizales"
+                    class="w-full h-96 object-cover transition-transform duration-300 group-hover:scale-105"
+                    loading="lazy" />
+                </picture>
+                <div
+                  class="absolute inset-0 bg-black bg-opacity-30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                  <p class="text-white text-center font-medium px-2">Labios pigmentados</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="swiper-slide">
+              <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                <img src="images/MicropigmentaciónPopayan.jpeg"
+                  alt="Cejas sombreadas con micropigmentación en Manizales"
+                  class="w-full h-96 object-cover transition-transform duration-300 group-hover:scale-105"
+                  loading="lazy" />
+                <div
+                  class="absolute inset-0 bg-black bg-opacity-30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                  <p class="text-white text-center font-medium px-2">Cejas sombreadas</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="swiper-slide">
+              <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                <img src="images/microshadingCejasPopayan.jpeg" alt="Cejas con microshading en Manizales"
+                  class="w-full h-96 object-cover transition-transform duration-300 group-hover:scale-105"
+                  loading="lazy" />
+                <div
+                  class="absolute inset-0 bg-black bg-opacity-30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                  <p class="text-white text-center font-medium px-2">Cejas con microshading</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="swiper-slide">
+              <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                <img src="images/PeloAPeloNataliaPinzon.jpeg" alt="Técnica pelo a pelo por Natalia Pinzón"
+                  class="w-full h-96 object-cover transition-transform duration-300 group-hover:scale-105"
+                  loading="lazy" />
+                <div
+                  class="absolute inset-0 bg-black bg-opacity-30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                  <p class="text-white text-center font-medium px-2">Técnica pelo a pelo</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 7 -->
+            <div class="swiper-slide">
+              <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                <img src="images/TatuajeCejasPopayan.jpeg" alt="Tatuaje de cejas en Manizales"
+                  class="w-full h-96 object-cover transition-transform duration-300 group-hover:scale-105"
+                  loading="lazy" />
+                <div
+                  class="absolute inset-0 bg-black bg-opacity-30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                  <p class="text-white text-center font-medium px-2">Tatuaje de cejas</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 8 -->
+            <div class="swiper-slide">
+              <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                <img src="images/TatuajeLabiosPopayan.jpeg" alt="Tatuaje de labios natural en Manizales"
+                  class="w-full h-96 object-cover transition-transform duration-300 group-hover:scale-105"
+                  loading="lazy" />
+                <div
+                  class="absolute inset-0 bg-black bg-opacity-30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                  <p class="text-white text-center font-medium px-2">Tatuaje de labios</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 9 -->
+            <div class="swiper-slide">
+              <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                <img src="images/TatuarCejasPopayan.jpeg" alt="Diseño de cejas tatuadas en Manizales"
+                  class="w-full h-96 object-cover transition-transform duration-300 group-hover:scale-105"
+                  loading="lazy" />
+                <div
+                  class="absolute inset-0 bg-black bg-opacity-30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                  <p class="text-white text-center font-medium px-2">Diseño de cejas</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 10 -->
+            <div class="swiper-slide">
+              <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                <img src="images/TrabajoArregloCejasPopayan.jpeg" alt="Corrección y arreglo de cejas en Manizales"
+                  class="w-full h-96 object-cover transition-transform duration-300 group-hover:scale-105"
+                  loading="lazy" />
+                <div
+                  class="absolute inset-0 bg-black bg-opacity-30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                  <p class="text-white text-center font-medium px-2">Corrección de cejas</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Botones de navegación -->
+          <div class="swiper-button-next text-pink-600"></div>
+          <div class="swiper-button-prev text-pink-600"></div>
+
+          <!-- Paginación -->
+          <div class="swiper-pagination mt-4"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION - SEO CRÍTICO (contenido en HTML, no en JS) -->
+    <section id="sobre-mi" class="py-12" aria-labelledby="about-title">
+      <div class="max-w-4xl mx-auto px-6">
+        <h2 id="about-title" class="text-2xl font-semibold mb-6">Sobre mí - Especialista en Micropigmentación</h2>
+        <article class="bg-white p-6 rounded-lg shadow-sm flex gap-6 flex-col md:flex-row">
+          <picture>
+            <source srcset="images/NataliaPinzonPopayan.webp" type="image/webp" />
+            <img src="images/NataliaPinzonPopayan.jpeg"
+              alt="Natalia Pinzón - Especialista en micropigmentación en Manizales"
+              class="w-full md:w-64 md:h-64 h-auto rounded-lg object-contain flex-shrink-0" loading="lazy" />
+          </picture>
+          <div>
+            <p class="text-gray-600 leading-relaxed">
+              Soy <strong>Natalia Pinzón</strong>, especialista en micropigmentación en Manizales con <strong>15 años de
+                experiencia</strong>
+              en el mundo de la pigmentación permanente. He trabajado perfeccionando técnicas de:
+            </p>
+            <ul class="mt-3 text-gray-600 space-y-2">
+              <li>✓ Micropigmentación de cejas (pelo a pelo, sombredadas, mixtas)</li>
+              <li>✓ Delineado permanente de ojos</li>
+              <li>✓ Pigmentación de labios</li>
+              <li>✓ Manejo correcto de bioseguridad y esterilización</li>
+              <li>✓ Resultados naturales y personalizados según tu tipo de piel</li>
+            </ul>
+          </div>
         </article>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- INFO SEO SECTION - Micropigmentación y Cuidados -->
-<section id="micropigmentacion-info" class="py-12 bg-white" aria-labelledby="info-title">
-  <div class="max-w-4xl mx-auto px-6">
-    
-    <h2 id="info-title" class="text-2xl font-semibold mb-6">
-      ¿Qué es la micropigmentación y qué debes saber antes y después del tratamiento?
-    </h2>
-
-    <p class="text-gray-600 leading-relaxed mb-6">
-      La <strong>micropigmentación</strong>, también conocida como <strong>maquillaje permanente</strong>, 
-      es un procedimiento estético que consiste en implantar pigmentos en las capas superficiales de la piel 
-      con el objetivo de mejorar, corregir y definir rasgos faciales como <strong>cejas, labios y ojos</strong>. 
-      En Popayán, este tratamiento es ideal para quienes buscan resultados naturales y duraderos, 
-      reduciendo el uso diario de maquillaje.
-    </p>
-
-    <h3 class="text-xl font-semibold mb-4">
-      ¿Qué esperar después de realizarte una micropigmentación?
-    </h3>
-
-    <p class="text-gray-600 leading-relaxed mb-4">
-      El día siguiente al tratamiento es completamente normal notar la zona tratada 
-      <strong>ligeramente inflamada, sensible o enrojecida</strong>. También pueden aparecer 
-      <strong>pequeñas costras o heridas superficiales</strong>, ya que el cuerpo inicia su proceso natural 
-      de cicatrización.
-    </p>
-
-    <p class="text-gray-600 leading-relaxed mb-4">
-      Durante los primeros días es fundamental mantener una <strong>higiene estricta</strong>, 
-      ya que la piel se encuentra más vulnerable y una mala limpieza podría provocar infecciones.
-    </p>
-
-    <p class="text-gray-600 leading-relaxed mb-6">
-      A los pocos días, el color puede verse <strong>más oscuro de lo esperado</strong>. 
-      Cuando la costra se desprende, muchas personas creen que el pigmento desapareció, 
-      pero esto es normal. El color real de la micropigmentación se <strong>estabiliza aproximadamente 
-      al mes</strong>, momento en el que se evalúa si es necesario realizar un retoque.
-    </p>
-
-    <h3 class="text-xl font-semibold mb-4">
-      Algunos Cuidados después de la micropigmentación
-    </h3>
-
-    <p class="text-gray-600 leading-relaxed mb-4">
-      Seguir correctamente los cuidados post tratamiento es clave para lograr un resultado uniforme, 
-      natural y duradero:
-    </p>
-
-    <ul class="list-disc pl-6 text-gray-600 space-y-2 mb-6">
-      <li>No usar lentes de contacto durante los primeros dos días para evitar contacto con bacterias.</li>
-      <li>
-        Aplicar crema cicatrizante 
-        <strong>tres veces al día</strong>, siempre con las manos limpias.
-      </li>
-      <li>
-        No mojar la zona tratada hasta que la costra se desprenda por completo. 
-        Evitar piscina, sauna, aguas termales y el mar.
-      </li>
-      <li>
-        Evitar la exposición directa al sol y no aplicar maquillaje ni productos cosméticos 
-        durante el proceso de cicatrización.
-      </li>
-      <li>
-        No realizar deportes ni actividad física intensa durante los primeros cinco días.
-      </li>
-    </ul>
-
-    <p class="text-gray-600 leading-relaxed">
-      La cicatrización suele tardar alrededor de <strong>10 días</strong>. 
-      Pasado este tiempo, podrás retomar tu rutina habitual. 
-      El retoque se realiza aproximadamente <strong>un mes después</strong> para perfeccionar el resultado final.
-    </p>
-
-  </div>
-</section>
-
-<section id="micropigmentacion-referencias" class="py-10 bg-gray-50" aria-labelledby="referencias-title">
-  <div class="max-w-6xl mx-auto px-6">
-
-    <h2 id="referencias-title" class="text-2xl font-semibold mb-3 text-center">
-      Proceso y cuidados de la micropigmentación
-    </h2>
-
-    <p class="text-center text-gray-600 text-sm max-w-3xl mx-auto mb-6">
-      Referencias visuales del proceso de sanación y cuidados posteriores.
-      <strong>Haz clic para ver cada imagen en tamaño completo.</strong>
-    </p>
-
-    <div class="flex flex-wrap justify-center gap-4">
-
-      <!-- Item -->
-      <a href="images/que-esperar-despues-micropigmentacion.jpeg"
-         target="_blank" rel="noopener"
-         class="group flex flex-col items-center text-xs text-gray-600 hover:text-pink-600 transition"
-         aria-label="Ver imagen: qué esperar después de la micropigmentación">
-        <div class="relative">
-          <span class="absolute inset-0 flex items-center justify-center text-white text-lg opacity-0 group-hover:opacity-100 transition">
-            🔍
-          </span>
+    <!-- CONTACTO SECTION - SEO CRÍTICO (ubicación en HTML) -->
+    <section id="contacto" class="py-12 bg-gray-50" aria-labelledby="contact-title">
+      <div class="max-w-4xl mx-auto px-6">
+        <h2 id="contact-title" class="text-2xl font-semibold mb-4">Te esperamos en Manizales</h2>
+        <address class="not-italic mb-6">
+          <p class="font-semibold text-gray-900">📍 Encuéntranos en:</p>
+          <p class="text-gray-600">Manizales, Caldas, Colombia</p>
+        </address>
+        <div class="arrival-media-grid">
+          <div class="arrival-video-card">
+            <div class="arrival-video-heading">
+              <span class="arrival-video-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M12 21s7-5.3 7-12a7 7 0 1 0-14 0c0 6.7 7 12 7 12Z" />
+                  <circle cx="12" cy="9" r="2.2" />
+                </svg>
+              </span>
+              <div>
+                <h3 class="arrival-video-title">¿Vienes a visitarnos? <span>Así puedes llegar</span></h3>
+                <p class="arrival-video-description">Mira el recorrido y encuentra fácilmente nuestro estudio en
+                  Manizales.</p>
+                <p class="font-semibold text-gray-900 underline underline-offset-4 decoration-2">
+                  Recuerda que solo atendemos por cita.
+                </p>
+              </div>
+            </div>
+            <div class="arrival-video-frame">
+              <video class="arrival-video" controls playsinline preload="none" poster="images/NataliaPinzonPopayan.webp"
+                aria-label="Video con indicaciones para llegar al local">
+                <source src="video/Video_negocio.mp4" type="video/mp4" />
+                Tu navegador no puede reproducir este video.
+              </video>
+            </div>
+          </div>
+          <aside class="arrival-map-card" aria-labelledby="arrival-map-title">
+            <div class="arrival-video-heading">
+              <span class="arrival-video-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3V6Z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 3v15m6-12v15" />
+                </svg>
+              </span>
+              <div>
+                <h3 id="arrival-map-title" class="arrival-video-title">Encuentra <span>nuestro estudio</span></h3>
+                <p class="arrival-video-description">Manizales, Caldas</p>
+              </div>
+            </div>
+            <div class="arrival-map-frame">
+              <iframe id="arrival-map" title="Mapa de ubicación en Manizales"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=-75.517901%2C5.067521%2C-75.515901%2C5.068771&amp;layer=mapnik&amp;marker=5.068146%2C-75.516901"
+                loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen>
+              </iframe>
+            </div>
+            <p class="arrival-map-note">
+              Consulta la ubicación en el mapa y planea tu visita.
+            </p>
+            <a id="arrival-map-link" class="arrival-map-link"
+              href="https://www.openstreetmap.org/?mlat=5.068146&amp;mlon=-75.516901#map=19/5.068146/-75.516901"
+              target="_blank" rel="noopener">
+              Abrir mapa y planear mi visita <span aria-hidden="true">↗</span>
+            </a>
+          </aside>
         </div>
-        <span class="mt-1 text-center leading-tight">
-          Qué esperar
-        </span>
-      </a>
-
-      <a href="images/cuidados-micropigmentacion-labios-2.jpeg" target="_blank" rel="noopener"
-         class="group flex flex-col items-center text-xs text-gray-600 hover:text-pink-600 transition">
-        <div class="relative">
-          <span class="absolute inset-0 flex items-center justify-center text-white text-lg opacity-0 group-hover:opacity-100 transition">🔍</span>
-        </div>
-        <span class="mt-1 text-center">Cicatrización</span>
-      </a>
-
-      <a href="images/proceso-sanacion-feliz.jpeg" target="_blank" rel="noopener"
-         class="group flex flex-col items-center text-xs text-gray-600 hover:text-pink-600 transition">
-        <div class="relative">
-          <span class="absolute inset-0 flex items-center justify-center text-white text-lg opacity-0 group-hover:opacity-100 transition">🔍</span>
-        </div>
-        <span class="mt-1 text-center">Sanación</span>
-      </a>
-
-      <a href="images/no-tatuaje-primer-capa-piel.jpeg" target="_blank" rel="noopener"
-         class="group flex flex-col items-center text-xs text-gray-600 hover:text-pink-600 transition">
-        <div class="relative">
-          <span class="absolute inset-0 flex items-center justify-center text-white text-lg opacity-0 group-hover:opacity-100 transition">🔍</span>
-        </div>
-        <span class="mt-1 text-center">No es tatuaje</span>
-      </a>
-
-      <a href="images/cuidados-delineado-ojos.jpeg" target="_blank" rel="noopener"
-         class="group flex flex-col items-center text-xs text-gray-600 hover:text-pink-600 transition">
-        <div class="relative">
-          <span class="absolute inset-0 flex items-center justify-center text-white text-lg opacity-0 group-hover:opacity-100 transition">🔍</span>
-        </div>
-        <span class="mt-1 text-center">Ojos</span>
-      </a>
-
-      <a href="images/cuidados-post-cejas.jpeg" target="_blank" rel="noopener"
-         class="group flex flex-col items-center text-xs text-gray-600 hover:text-pink-600 transition">
-        <div class="relative">
-          <span class="absolute inset-0 flex items-center justify-center text-white text-lg opacity-0 group-hover:opacity-100 transition">🔍</span>
-        </div>
-        <span class="mt-1 text-center">Cejas</span>
-      </a>
-
-      <a href="images/cuidados-micropigmentacion-labios.jpeg" target="_blank" rel="noopener"
-         class="group flex flex-col items-center text-xs text-gray-600 hover:text-pink-600 transition">
-        <div class="relative">
-          <span class="absolute inset-0 flex items-center justify-center text-white text-lg opacity-0 group-hover:opacity-100 transition">🔍</span>
-        </div>
-        <span class="mt-1 text-center">Labios</span>
-      </a>
-    </div>
-
-  </div>
-</section>
-
-
-
-  <!-- PORTFOLIO SECTION - Puede cargarse desde JS (no es crítico para SEO) -->
-  <section id="trabajos" class="py-12 bg-gray-50" aria-labelledby="portfolio-title">
-    <div class="max-w-6xl mx-auto px-6">
-      <h2 id="portfolio-title" class="text-3xl font-bold mb-10 text-center text-gray-900">Galería: Trabajos realizados</h2>
-
-      <!-- Swiper -->
-      <div class="swiper mySwiper">
-        <div class="swiper-wrapper">
-          <!-- Card 1 -->
-          <div class="swiper-slide">
-            <div class="group relative overflow-hidden rounded-lg shadow-lg">
-              <picture>
-                <source srcset="images/CejasPeloAPeloPopayan.webp" type="image/webp" />
-                <img src="images/CejasPeloAPeloPopayan.jpeg" alt="Cejas pelo a pelo natural en Popayán" class="w-full h-96 object-cover transition-transform duration-300 group-hover:scale-105" loading="lazy" />
-              </picture>
-              <div class="absolute inset-0 bg-black bg-opacity-30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
-                <p class="text-white text-center font-medium px-2">Cejas pelo a pelo</p>
-              </div>
-            </div>
-          </div>
-
-          <!-- Card 2 -->
-          <div class="swiper-slide">
-            <div class="group relative overflow-hidden rounded-lg shadow-lg">
-              <picture>
-                <source srcset="images/MicroblandingCejasPopayan.webp" type="image/webp" />
-                <img src="images/MicroblandingCejasPopayan.jpeg" alt="Transformación de cejas con microblading en Popayán" class="w-full h-96 object-cover transition-transform duration-300 group-hover:scale-105" loading="lazy" />
-              </picture>
-              <div class="absolute inset-0 bg-black bg-opacity-30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
-                <p class="text-white text-center font-medium px-2">Transformación de cejas</p>
-              </div>
-            </div>
-          </div>
-
-          <!-- Card 3 -->
-          <div class="swiper-slide">
-            <div class="group relative overflow-hidden rounded-lg shadow-lg">
-              <picture>
-                <source srcset="images/MicropigmentaciónLabiosPopayan.webp" type="image/webp" />
-                <img src="images/MicropigmentaciónLabiosPopayan.jpeg" alt="Labios pigmentados natural en Popayán" class="w-full h-96 object-cover transition-transform duration-300 group-hover:scale-105" loading="lazy" />
-              </picture>
-              <div class="absolute inset-0 bg-black bg-opacity-30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
-                <p class="text-white text-center font-medium px-2">Labios pigmentados</p>
-              </div>
-            </div>
-          </div>
-
-          <!-- Card 4 -->
-          <div class="swiper-slide">
-            <div class="group relative overflow-hidden rounded-lg shadow-lg">
-              <img src="images/MicropigmentaciónPopayan.jpeg" alt="Cejas sombreadas con micropigmentación en Popayán" class="w-full h-96 object-cover transition-transform duration-300 group-hover:scale-105" loading="lazy" />
-              <div class="absolute inset-0 bg-black bg-opacity-30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
-                <p class="text-white text-center font-medium px-2">Cejas sombreadas</p>
-              </div>
-            </div>
-          </div>
-
-          <!-- Card 5 -->
-          <div class="swiper-slide">
-            <div class="group relative overflow-hidden rounded-lg shadow-lg">
-              <img src="images/microshadingCejasPopayan.jpeg" alt="Cejas con microshading en Popayán" class="w-full h-96 object-cover transition-transform duration-300 group-hover:scale-105" loading="lazy" />
-              <div class="absolute inset-0 bg-black bg-opacity-30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
-                <p class="text-white text-center font-medium px-2">Cejas con microshading</p>
-              </div>
-            </div>
-          </div>
-
-          <!-- Card 6 -->
-          <div class="swiper-slide">
-            <div class="group relative overflow-hidden rounded-lg shadow-lg">
-              <img src="images/PeloAPeloNataliaPinzon.jpeg" alt="Técnica pelo a pelo por Natalia Pinzón" class="w-full h-96 object-cover transition-transform duration-300 group-hover:scale-105" loading="lazy" />
-              <div class="absolute inset-0 bg-black bg-opacity-30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
-                <p class="text-white text-center font-medium px-2">Técnica pelo a pelo</p>
-              </div>
-            </div>
-          </div>
-
-          <!-- Card 7 -->
-          <div class="swiper-slide">
-            <div class="group relative overflow-hidden rounded-lg shadow-lg">
-              <img src="images/TatuajeCejasPopayan.jpeg" alt="Tatuaje de cejas en Popayán" class="w-full h-96 object-cover transition-transform duration-300 group-hover:scale-105" loading="lazy" />
-              <div class="absolute inset-0 bg-black bg-opacity-30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
-                <p class="text-white text-center font-medium px-2">Tatuaje de cejas</p>
-              </div>
-            </div>
-          </div>
-
-          <!-- Card 8 -->
-          <div class="swiper-slide">
-            <div class="group relative overflow-hidden rounded-lg shadow-lg">
-              <img src="images/TatuajeLabiosPopayan.jpeg" alt="Tatuaje de labios natural en Popayán" class="w-full h-96 object-cover transition-transform duration-300 group-hover:scale-105" loading="lazy" />
-              <div class="absolute inset-0 bg-black bg-opacity-30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
-                <p class="text-white text-center font-medium px-2">Tatuaje de labios</p>
-              </div>
-            </div>
-          </div>
-
-          <!-- Card 9 -->
-          <div class="swiper-slide">
-            <div class="group relative overflow-hidden rounded-lg shadow-lg">
-              <img src="images/TatuarCejasPopayan.jpeg" alt="Diseño de cejas tatuadas en Popayán" class="w-full h-96 object-cover transition-transform duration-300 group-hover:scale-105" loading="lazy" />
-              <div class="absolute inset-0 bg-black bg-opacity-30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
-                <p class="text-white text-center font-medium px-2">Diseño de cejas</p>
-              </div>
-            </div>
-          </div>
-
-          <!-- Card 10 -->
-          <div class="swiper-slide">
-            <div class="group relative overflow-hidden rounded-lg shadow-lg">
-              <img src="images/TrabajoArregloCejasPopayan.jpeg" alt="Corrección y arreglo de cejas en Popayán" class="w-full h-96 object-cover transition-transform duration-300 group-hover:scale-105" loading="lazy" />
-              <div class="absolute inset-0 bg-black bg-opacity-30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
-                <p class="text-white text-center font-medium px-2">Corrección de cejas</p>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Botones de navegación -->
-        <div class="swiper-button-next text-pink-600"></div>
-        <div class="swiper-button-prev text-pink-600"></div>
-
-        <!-- Paginación -->
-        <div class="swiper-pagination mt-4"></div>
+        <br><br>
+        <h3 class="text-gray-900 text-sm">Contáctame por WhatsApp para agendar tu cita de micropigmentación:</h3>
+        <p class="mt-2 font-semibold text-pink-600">WhatsApp: <span id="footer-phone">+57 3137300964</span></p>
+        <h3 class="mt-4 text-gray-800 text-sm">Estoy disponible para consultas y sesiones de micropigmentación de cejas,
+          ojos y labios en Manizales.</h3>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ABOUT SECTION - SEO CRÍTICO (contenido en HTML, no en JS) -->
-  <section id="sobre-mi" class="py-12" aria-labelledby="about-title">
-    <div class="max-w-4xl mx-auto px-6">
-      <h2 id="about-title" class="text-2xl font-semibold mb-6">Sobre mí - Especialista en Micropigmentación</h2>
-      <article class="bg-white p-6 rounded-lg shadow-sm flex gap-6 flex-col md:flex-row">
-        <picture>
-          <source srcset="images/NataliaPinzonPopayan.webp" type="image/webp" />
-          <img src="images/NataliaPinzonPopayan.jpeg" alt="Natalia Pinzón - Especialista en micropigmentación en Popayán" class="w-full md:w-64 md:h-64 h-auto rounded-lg object-contain flex-shrink-0" loading="lazy" />
-        </picture>
+  </main>
+
+  <!-- FOOTER (contenido crítico en HTML, datos desde config.json) -->
+  <footer class="border-t" role="contentinfo">
+    <div class="max-w-6xl mx-auto px-6 py-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-6">
+        <!-- Navegación rápida -->
         <div>
-          <p class="text-gray-600 leading-relaxed">
-            Soy <strong>Natalia Pinzón</strong>, especialista en micropigmentación en Popayán con <strong>15 años de experiencia</strong> 
-            en el mundo de la pigmentación permanente. He trabajado perfeccionando técnicas de:
-          </p>
-          <ul class="mt-3 text-gray-600 space-y-2">
-            <li>✓ Micropigmentación de cejas (pelo a pelo, sombredadas, mixtas)</li>
-            <li>✓ Delineado permanente de ojos</li>
-            <li>✓ Pigmentación de labios</li>
-            <li>✓ Manejo correcto de bioseguridad y esterilización</li>
-            <li>✓ Resultados naturales y personalizados según tu tipo de piel</li>
+          <h3 class="font-semibold mb-3">Navegación</h3>
+          <ul class="text-gray-600 text-sm space-y-1">
+            <li><a href="#servicios" class="hover:text-pink-600">Servicios</a></li>
+            <li><a href="#trabajos" class="hover:text-pink-600">Trabajos</a></li>
+            <li><a href="#sobre-mi" class="hover:text-pink-600">Sobre mí</a></li>
+            <li><a href="#contacto" class="hover:text-pink-600">Contacto</a></li>
           </ul>
         </div>
-      </article>
-    </div>
-  </section>
-
-  <!-- CONTACTO SECTION - SEO CRÍTICO (ubicación en HTML) -->
-  <section id="contacto" class="py-12 bg-gray-50" aria-labelledby="contact-title">
-    <div class="max-w-4xl mx-auto px-6">
-      <h2 id="contact-title" class="text-2xl font-semibold mb-4">Contacto - Popayán, Colombia</h2>
-      <address class="not-italic mb-6">
-        <p class="font-semibold text-gray-900">📍 Ubicación:</p>
-        <p class="text-gray-600">Popayán, Departamento del Cauca, Colombia</p>
-      </address>
-      <p class="text-gray-600 text-sm">Contáctame por WhatsApp para agendar tu cita de micropigmentación:</p>
-      <p class="mt-2 font-semibold text-pink-600">WhatsApp: <span id="footer-phone">+57 3137300964</span></p>
-      <p class="mt-4 text-gray-600 text-sm">Estoy disponible para consultas y sesiones de micropigmentación de cejas, ojos y labios en Popayán.</p>
-    </div>
-  </section>
-
-</main>
-
-<!-- FOOTER (contenido crítico en HTML, datos desde config.json) -->
-<footer class="border-t" role="contentinfo">
-  <div class="max-w-6xl mx-auto px-6 py-8">
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-6">
-      <!-- Navegación rápida -->
-      <div>
-        <h3 class="font-semibold mb-3">Navegación</h3>
-        <ul class="text-gray-600 text-sm space-y-1">
-          <li><a href="#servicios" class="hover:text-pink-600">Servicios</a></li>
-          <li><a href="#trabajos" class="hover:text-pink-600">Trabajos</a></li>
-          <li><a href="#sobre-mi" class="hover:text-pink-600">Sobre mí</a></li>
-          <li><a href="#contacto" class="hover:text-pink-600">Contacto</a></li>
-        </ul>
+        <!-- Contacto -->
+        <div>
+          <h3 class="font-semibold mb-3">Contacto</h3>
+          <ul class="text-gray-600 text-sm space-y-1">
+            <li>WhatsApp: <span id="footer-phone">+57 3137300964</span></li>
+            <li>Instagram: <a href="" id="footer-instagram" class="hover:text-pink-600">@natymicropigmentadora</a></li>
+            <li>Ubicación: Manizales, Colombia</li>
+          </ul>
+        </div>
+        <!-- Info -->
+        <div>
+          <h3 class="font-semibold mb-3">Servicios</h3>
+          <ul class="text-gray-600 text-sm space-y-1">
+            <li><a href="#servicios" class="hover:text-pink-600">Micropigmentación de cejas</a></li>
+            <li><a href="#servicios" class="hover:text-pink-600">Delineado de ojos</a></li>
+            <li><a href="#servicios" class="hover:text-pink-600">Micropigmentación de labios</a></li>
+          </ul>
+        </div>
       </div>
-      <!-- Contacto -->
-      <div>
-        <h3 class="font-semibold mb-3">Contacto</h3>
-        <ul class="text-gray-600 text-sm space-y-1">
-          <li>WhatsApp: <span id="footer-phone">+57 3137300964</span></li>
-          <li>Instagram: <a href="" id="footer-instagram" class="hover:text-pink-600">@natymicropigmentadora</a></li>
-          <li>Ubicación: Popayán, Colombia</li>
-        </ul>
-      </div>
-      <!-- Info -->
-      <div>
-        <h3 class="font-semibold mb-3">Servicios</h3>
-        <ul class="text-gray-600 text-sm space-y-1">
-          <li><a href="#servicios" class="hover:text-pink-600">Micropigmentación de cejas</a></li>
-          <li><a href="#servicios" class="hover:text-pink-600">Delineado de ojos</a></li>
-          <li><a href="#servicios" class="hover:text-pink-600">Micropigmentación de labios</a></li>
-        </ul>
-      </div>
+      <p id="footer-copyright" class="text-center text-sm text-gray-500 pt-6 border-t">
+        © 2026 Natalia Pinzón - Micropigmentación Manizales
+      </p>
     </div>
-    <p id="footer-copyright" class="text-center text-sm text-gray-500 pt-6 border-t">
-      © 2026 Natalia Pinzón - Micropigmentación Popayán
-    </p>
-  </div>
-</footer>
+  </footer>
 
-<!-- Botón flotante WhatsApp - Atributo href se actualizará desde config.json -->
-<a
-  id="whatsapp-fab"
-  href="#contacto"
-  target="_blank"
-  rel="noopener"
-  aria-label="Contactar por WhatsApp"
-  class="fixed right-6 bottom-6 z-50 flex items-center justify-center w-14 h-14 bg-green-500 hover:bg-green-600 text-white rounded-full shadow-lg transition-transform transform hover:scale-110"
->
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-7 h-7" aria-hidden="true">
-    <path d="M20.52 3.48A11.93 11.93 0 0012 0C5.373 0 .002 5.373.002 12.001c0 2.116.553 4.19 1.603 6.03L0 24l6.127-1.605A11.93 11.93 0 0012 24c6.627 0 12-5.373 12-11.999 0-3.197-1.248-6.197-3.48-8.52zM12 21.5c-1.785 0-3.498-.47-4.997-1.356l-.355-.206-3.64.954.97-3.55-.23-.37A9.5 9.5 0 0112 3.5c5.246 0 9.5 4.254 9.5 9.5S17.246 22.5 12 22.5z"/>
-    <path d="M17.076 14.217c-.294-.147-1.737-.86-2.005-.958-.268-.099-.463-.147-.658.148-.196.294-.757.958-.93 1.155-.17.197-.34.222-.633.074-.293-.148-1.236-.455-2.353-1.45-.87-.774-1.456-1.73-1.626-2.024-.17-.294-.018-.45.13-.597.134-.134.295-.347.443-.52.148-.174.197-.296.295-.494.098-.197.049-.37-.025-.517-.074-.148-.658-1.587-.903-2.175-.238-.569-.48-.492-.658-.502l-.56-.01c-.197 0-.517.074-.788.37-.268.296-1.02.998-1.02 2.432 0 1.433 1.045 2.822 1.191 3.017.147.197 2.06 3.15 4.995 4.417 1.393.602 2.48.962 3.334 1.233 1.4.436 2.676.374 3.685.227.112-.033 1.737-.707 1.985-1.392.248-.684.248-1.27.173-1.392-.074-.123-.268-.197-.562-.345z"/>
-  </svg>
-</a>
+  <!-- Botón flotante WhatsApp - Atributo href se actualizará desde config.json -->
+  <a id="whatsapp-fab" href="#contacto" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp"
+    class="fixed right-6 bottom-6 z-50 flex items-center justify-center w-14 h-14 bg-green-500 hover:bg-green-600 text-white rounded-full shadow-lg transition-transform transform hover:scale-110">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-7 h-7" aria-hidden="true">
+      <path
+        d="M20.52 3.48A11.93 11.93 0 0012 0C5.373 0 .002 5.373.002 12.001c0 2.116.553 4.19 1.603 6.03L0 24l6.127-1.605A11.93 11.93 0 0012 24c6.627 0 12-5.373 12-11.999 0-3.197-1.248-6.197-3.48-8.52zM12 21.5c-1.785 0-3.498-.47-4.997-1.356l-.355-.206-3.64.954.97-3.55-.23-.37A9.5 9.5 0 0112 3.5c5.246 0 9.5 4.254 9.5 9.5S17.246 22.5 12 22.5z" />
+      <path
+        d="M17.076 14.217c-.294-.147-1.737-.86-2.005-.958-.268-.099-.463-.147-.658.148-.196.294-.757.958-.93 1.155-.17.197-.34.222-.633.074-.293-.148-1.236-.455-2.353-1.45-.87-.774-1.456-1.73-1.626-2.024-.17-.294-.018-.45.13-.597.134-.134.295-.347.443-.52.148-.174.197-.296.295-.494.098-.197.049-.37-.025-.517-.074-.148-.658-1.587-.903-2.175-.238-.569-.48-.492-.658-.502l-.56-.01c-.197 0-.517.074-.788.37-.268.296-1.02.998-1.02 2.432 0 1.433 1.045 2.822 1.191 3.017.147.197 2.06 3.15 4.995 4.417 1.393.602 2.48.962 3.334 1.233 1.4.436 2.676.374 3.685.227.112-.033 1.737-.707 1.985-1.392.248-.684.248-1.27.173-1.392-.074-.123-.268-.197-.562-.345z" />
+    </svg>
+  </a>
 
-<!-- JSON-LD Schema (Google) - CRÍTICO para SEO Local -->
-<script type="application/ld+json">
+  <!-- JSON-LD Schema (Google) - CRÍTICO para SEO Local -->
+  <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@language": "es",
   "@type": "LocalBusiness",
   "name": "Natalia Pinzón - Micropigmentación",
   "image": "https://nataliapinzon.co/images/natalia.jpg",
-  "description": "Especialista en micropigmentación en Popayán con 15 años de experiencia",
+  "description": "Especialista en micropigmentación en Manizales con 15 años de experiencia",
   "address": {
     "@type": "PostalAddress",
-    "addressLocality": "Popayán",
-    "addressRegion": "Cauca",
+    "addressLocality": "Manizales",
+    "addressRegion": "Caldas",
     "addressCountry": "CO"
   },
   "telephone": "+573137300964",
@@ -538,8 +626,9 @@
 }
 </script>
 
-<!-- App JS -->
-<script src="js/app.js"></script>
+  <!-- App JS -->
+  <script src="js/app.js"></script>
 
 </body>
+
 </html>
