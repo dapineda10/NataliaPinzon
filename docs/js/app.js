@@ -14,6 +14,7 @@ fetch('config.json')
     console.log('✅ config.json cargado');
     updateWhatsAppLinks(config);
     updateFooter(config);
+    updateArrivalMap(config);
     initSwiper();
   })
   .catch(err => console.error('❌ Error:', err));
@@ -72,6 +73,58 @@ function updateFooter(config) {
 }
 
 /**
+ * Actualiza el mapa con las coordenadas configuradas
+ */
+function updateArrivalMap(config) {
+  const map = document.getElementById('arrival-map');
+  const mapLink = document.getElementById('arrival-map-link');
+  const location = config.location;
+
+  if (!map || !mapLink || !location) {
+    console.error('❌ No se encontró el mapa o su configuración');
+    return;
+  }
+
+  const { latitude, longitude, zoom } = location;
+  if (
+    typeof latitude !== 'number' ||
+    typeof longitude !== 'number' ||
+    !Number.isInteger(zoom) ||
+    latitude < -85 ||
+    latitude > 85 ||
+    longitude < -180 ||
+    longitude > 180 ||
+    zoom < 1 ||
+    zoom > 19
+  ) {
+    console.error('❌ Coordenadas o zoom inválidos en config.json');
+    return;
+  }
+
+  const scale = 2 ** (16 - zoom);
+  const latitudeRadius = 0.005 * scale;
+  const longitudeRadius = 0.008 * scale;
+  const bounds = [
+    longitude - longitudeRadius,
+    latitude - latitudeRadius,
+    longitude + longitudeRadius,
+    latitude + latitudeRadius
+  ];
+
+  const embedUrl = new URL('https://www.openstreetmap.org/export/embed.html');
+  embedUrl.searchParams.set('bbox', bounds.join(','));
+  embedUrl.searchParams.set('layer', 'mapnik');
+  embedUrl.searchParams.set('marker', `${latitude},${longitude}`);
+  map.src = embedUrl.toString();
+
+  const openMapUrl = new URL('https://www.openstreetmap.org/');
+  openMapUrl.searchParams.set('mlat', latitude);
+  openMapUrl.searchParams.set('mlon', longitude);
+  openMapUrl.hash = `map=${zoom}/${latitude}/${longitude}`;
+  mapLink.href = openMapUrl.toString();
+}
+
+/**
  * Inicializa Swiper
  */
 function initSwiper() {
@@ -81,6 +134,10 @@ function initSwiper() {
     slidesPerView: 1,
     spaceBetween: 20,
     loop: true,
+    autoplay: {
+      delay: 5000,
+      disableOnInteraction: false
+    },
     pagination: { el: '.swiper-pagination', clickable: true },
     navigation: { nextEl: '.swiper-button-next', prevEl: '.swiper-button-prev' },
     breakpoints: {
