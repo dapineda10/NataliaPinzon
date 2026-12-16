@@ -4,4 +4,4 @@ Allow: /
 Disallow: /admin/
 Disallow: /private/
 
-Sitemap: https://nataliapinzon.co/sitemap.xml
+Sitemap: https://natapinzon.co/sitemap.xml
